@@ -18,7 +18,7 @@
    Ondo Stocks carry a "synthetic shares" multiplier (Ondo's SyntheticSharesOracle), so one token is not always one
    share; one xStock tracks one share. The two issuers are kept apart.
 
-   Stellar: Horizon's balances for the asset (as tkfunds.mjs). Solana: getTokenSupply (SPL and Token-2022).
+   Stellar: Horizon's balances for the asset (as tkfunds.mjs). WTGXX's Stellar asset code is WTGX (Horizon, 29 Nov 2026). Solana: getTokenSupply (SPL and Token-2022).
    A chain not read today is logged and left missing. No dependencies (Node 20). RWA_NOW: tests only. */
 import fs from 'node:fs';
 const OUT = 'rwa.json', KEEP = 1100, NOW = process.env.RWA_NOW ? Date.parse(process.env.RWA_NOW) : Date.now(), today = new Date(NOW).toISOString().slice(0, 10);
@@ -42,7 +42,7 @@ const FUNDS = {
   usyc: { name: 'Circle USYC', issuer: 'Circle', src: CIRCLE, chains: { ethereum: '0x136471a34f6ef19fE571EFFC1CA711fdb8E49f2b', bnb: '0x8D0fA28f221eB5735BC71d3a0Da67EE5bC821311', solana: '7LWanZteUKtvFjv4MHYgKXXdAuCQYFPJysL9pxxdRQGn' } },
   wtgxx: { name: 'WisdomTree Treasury Money Market Digital Fund (WTGXX)', issuer: 'WisdomTree', src: WT, chains: { ethereum: '0x1feCF3d9d4Fee7f2c02917A66028a48C6706c179', arbitrum: '0xfeb26f0943c3885b2cb85a9f933975356c81c33d',
     avalanche: '0x870FD36B3bf7f5abeEEa2C8D4abdF1dc4E33109d', optimism: '0x870FD36B3bf7f5abeEEa2C8D4abdF1dc4E33109d', base: '0x5096b85Ed11798fDdCB8b5CB27C399c04689c435',
-    solana: 'Em46fxxwgY2RRoUbBMSbEjJwY62x3ESMNdhnsGpEKewm', stellar: 'WTGXX:GDMBNMFJ3TRFLASJ6UGETFME3PJPNKPU24C7KFDBEBPQFG2CI6UC3JG6' } },
+    solana: 'Em46fxxwgY2RRoUbBMSbEjJwY62x3ESMNdhnsGpEKewm', stellar: 'WTGX:GDMBNMFJ3TRFLASJ6UGETFME3PJPNKPU24C7KFDBEBPQFG2CI6UC3JG6' } },
   ustb: { name: 'Superstate Short Duration US Government Securities Fund (USTB)', issuer: 'Superstate', src: SS, chains: { ethereum: '0x43415eB6ff9DB7E26A15b704e7A3eDCe97d31C4e', solana: 'CCz3SGVziFeLYk2xfEstkiqJfYkjaSWb2GCABYsVcjo2' } },
   uscc: { name: 'Superstate Crypto Carry Fund (USCC)', issuer: 'Superstate', src: SS, chains: { ethereum: '0x14d60e7fdc0d71d8611742720e4c50e7a974020c', solana: 'BTRR3sj1Bn2ZjuemgbeQ6SCtf84iXS81CS7UDTSxUCaK' } },
   ousg: { name: 'Ondo Short-Term US Government Treasuries (OUSG)', issuer: 'Ondo', src: ONDO, chains: { ethereum: '0x1B19C19393e2d034D8Ff31ff34c81252FcBbee92', polygon: '0xbA11C5effA33c4D6F8f593CFA394241CfE925811', solana: 'i7u4r16TcsJTgq1kAG8opmVZyVnAKBwLKu6ZPMwzxNc' } },
