@@ -98,6 +98,12 @@ jobs:
         env:
           ISSUANCE_RPCS: ${{ secrets.ISSUANCE_RPCS }}
         run: node tools/stables.mjs
+      - name: Real-world assets on chain, tokenised funds and equities from the issuers' own addresses (r390, AP105)
+        if: always()
+        env:
+          ISSUANCE_RPCS: ${{ secrets.ISSUANCE_RPCS }}
+          BSC_RPCS: ${{ secrets.BSC_RPCS }}
+        run: node tools/rwa.mjs
       - name: Market Structure labels, one row per day (r289, struct-v2 from r294)
         if: always()
         run: node tools/structure.mjs
@@ -136,6 +142,7 @@ jobs:
           if [ -f buidl.json ]; then git add buidl.json; fi
           if [ -f tkfunds.json ]; then git add tkfunds.json; fi
           if [ -f stables.json ]; then git add stables.json; fi
+          if [ -f rwa.json ]; then git add rwa.json; fi
           if [ -f structure.json ]; then git add structure.json; fi
           if git diff --cached --quiet; then echo "Index unchanged"; exit 0; fi
           git commit -m "Index: $(node -e "const i=require('./index.json');console.log(i.days[i.days.length-1].date+' · '+i.days.length+' days')")"
