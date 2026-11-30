@@ -4074,6 +4074,487 @@
      "rie_trading": 38117
     }
    }
+  },
+  {
+   "asOf": "2026-11-27T23:59:59Z",
+   "published": "2026-11-30",
+   "src": "https://www.adgm.com/globalassets/market-disclosure/content/disclosure/disclosure-on-outstanding-certificates-as-of-27-nov-2026_11_30_2026_06-00-01.pdf",
+   "reporting_entity": "BTech Services Limited",
+   "note": "118 rows; new since 20 Nov: FRHCB, SOXXB, IGVB, ARTYB, IBITB; listed 2026-11-30 09:15:27 (time zone not stated); PDF SHA-256 d74433a7dd584a3b08f1e18e47a8f63e22af96bc59a7ad31ed61894b4f86811f; whole certificates as filed; each row checked against its printed percentage of the maximum offered; ticker split across lines in the PDF (GOOGL B) joined; PDDB total trading within RIE printed as -38, filed as printed; SNDKB 134212 (20 Nov: 70830), not explained by BTech’s 8-for-1 SanDisk notice; TTWOB (prospectus 27 Nov) not yet in the table",
+   "rows": {
+    "AMDB": {
+     "outstanding": 9059,
+     "rie_trading": 7166
+    },
+    "CRCLB": {
+     "outstanding": 2238787,
+     "rie_trading": 2028615
+    },
+    "EWYB": {
+     "outstanding": 82523,
+     "rie_trading": 79586
+    },
+    "INTCB": {
+     "outstanding": 738019,
+     "rie_trading": 687572
+    },
+    "MSTRB": {
+     "outstanding": 713311,
+     "rie_trading": 603963
+    },
+    "MUB": {
+     "outstanding": 105643,
+     "rie_trading": 94353
+    },
+    "NVDAB": {
+     "outstanding": 1245880,
+     "rie_trading": 1126559
+    },
+    "SNDKB": {
+     "outstanding": 134212,
+     "rie_trading": 130443
+    },
+    "SPCXB": {
+     "outstanding": 741683,
+     "rie_trading": 621225
+    },
+    "TSLAB": {
+     "outstanding": 40869,
+     "rie_trading": 30352
+    },
+    "MSFTB": {
+     "outstanding": 5953,
+     "rie_trading": 4474
+    },
+    "QQQB": {
+     "outstanding": 154902,
+     "rie_trading": 97651
+    },
+    "METAB": {
+     "outstanding": 6737,
+     "rie_trading": 5484
+    },
+    "LITEB": {
+     "outstanding": 5127,
+     "rie_trading": 3228
+    },
+    "PLTRB": {
+     "outstanding": 10496,
+     "rie_trading": 9270
+    },
+    "GOOGLB": {
+     "outstanding": 276922,
+     "rie_trading": 244986
+    },
+    "QCOMB": {
+     "outstanding": 14844,
+     "rie_trading": 11875
+    },
+    "COINB": {
+     "outstanding": 117596,
+     "rie_trading": 105666
+    },
+    "SPYB": {
+     "outstanding": 32189,
+     "rie_trading": 22651
+    },
+    "WDCB": {
+     "outstanding": 6343,
+     "rie_trading": 5938
+    },
+    "GLWB": {
+     "outstanding": 12081,
+     "rie_trading": 10663
+    },
+    "NBISB": {
+     "outstanding": 248954,
+     "rie_trading": 245876
+    },
+    "SOXLB": {
+     "outstanding": 3264748,
+     "rie_trading": 3224176
+    },
+    "DRAMB": {
+     "outstanding": 438477,
+     "rie_trading": 425990
+    },
+    "CBRSB": {
+     "outstanding": 49997,
+     "rie_trading": 40604
+    },
+    "SKHYB": {
+     "outstanding": 293868,
+     "rie_trading": 278434
+    },
+    "ARMB": {
+     "outstanding": 9213,
+     "rie_trading": 8760
+    },
+    "AAOIB": {
+     "outstanding": 144206,
+     "rie_trading": 106472
+    },
+    "IBMB": {
+     "outstanding": 3141,
+     "rie_trading": 2478
+    },
+    "RKLBB": {
+     "outstanding": 31902,
+     "rie_trading": 27144
+    },
+    "NOKB": {
+     "outstanding": 215372,
+     "rie_trading": 194375
+    },
+    "TSMB": {
+     "outstanding": 23851,
+     "rie_trading": 18800
+    },
+    "BABAB": {
+     "outstanding": 84386,
+     "rie_trading": 32599
+    },
+    "AVGOB": {
+     "outstanding": 11976,
+     "rie_trading": 9750
+    },
+    "MRVLB": {
+     "outstanding": 47236,
+     "rie_trading": 44814
+    },
+    "HOODB": {
+     "outstanding": 49322,
+     "rie_trading": 38294
+    },
+    "KORUB": {
+     "outstanding": 4123110,
+     "rie_trading": 4094706
+    },
+    "AXTIB": {
+     "outstanding": 59998,
+     "rie_trading": 58142
+    },
+    "CRWVB": {
+     "outstanding": 62402,
+     "rie_trading": 52477
+    },
+    "MUUB": {
+     "outstanding": 212130,
+     "rie_trading": 206428
+    },
+    "MVLLB": {
+     "outstanding": 173833,
+     "rie_trading": 169552
+    },
+    "SNXXB": {
+     "outstanding": 2867519,
+     "rie_trading": 2808563
+    },
+    "INTWB": {
+     "outstanding": 859023,
+     "rie_trading": 844129
+    },
+    "TQQQB": {
+     "outstanding": 271544,
+     "rie_trading": 251604
+    },
+    "QNTB": {
+     "outstanding": 13898,
+     "rie_trading": 11187
+    },
+    "ORCLB": {
+     "outstanding": 79227,
+     "rie_trading": 15348
+    },
+    "AAPLB": {
+     "outstanding": 10716,
+     "rie_trading": 5157
+    },
+    "BEB": {
+     "outstanding": 15481,
+     "rie_trading": 14879
+    },
+    "AMZNB": {
+     "outstanding": 18745,
+     "rie_trading": 16895
+    },
+    "SOXSB": {
+     "outstanding": 49955,
+     "rie_trading": 46726
+    },
+    "DELLB": {
+     "outstanding": 2578,
+     "rie_trading": 2340
+    },
+    "FLNCB": {
+     "outstanding": 162473,
+     "rie_trading": 127034
+    },
+    "AMATB": {
+     "outstanding": 4045,
+     "rie_trading": 3504
+    },
+    "PYPLB": {
+     "outstanding": 11886,
+     "rie_trading": 10390
+    },
+    "GSB": {
+     "outstanding": 844,
+     "rie_trading": 749
+    },
+    "SMHB": {
+     "outstanding": 4306,
+     "rie_trading": 4007
+    },
+    "BMNRB": {
+     "outstanding": 532558,
+     "rie_trading": 494925
+    },
+    "SMCIB": {
+     "outstanding": 57291,
+     "rie_trading": 33530
+    },
+    "IRENB": {
+     "outstanding": 289687,
+     "rie_trading": 210831
+    },
+    "ASMLB": {
+     "outstanding": 788,
+     "rie_trading": 711
+    },
+    "NFLXB": {
+     "outstanding": 28050,
+     "rie_trading": 21713
+    },
+    "ASTSB": {
+     "outstanding": 39937,
+     "rie_trading": 34616
+    },
+    "COHRB": {
+     "outstanding": 7828,
+     "rie_trading": 7196
+    },
+    "CRDOB": {
+     "outstanding": 4766,
+     "rie_trading": 3692
+    },
+    "USARB": {
+     "outstanding": 130200,
+     "rie_trading": 111411
+    },
+    "ALABB": {
+     "outstanding": 3150,
+     "rie_trading": 2735
+    },
+    "GMEB": {
+     "outstanding": 258340,
+     "rie_trading": 197012
+    },
+    "DJTB": {
+     "outstanding": 197379,
+     "rie_trading": 121668
+    },
+    "MRNAB": {
+     "outstanding": 9153,
+     "rie_trading": 7393
+    },
+    "STXB": {
+     "outstanding": 861,
+     "rie_trading": 765
+    },
+    "SQQQB": {
+     "outstanding": 14932,
+     "rie_trading": 11897
+    },
+    "CRWDB": {
+     "outstanding": 2616,
+     "rie_trading": 2337
+    },
+    "HIMSB": {
+     "outstanding": 29503,
+     "rie_trading": 21521
+    },
+    "CRMB": {
+     "outstanding": 2452,
+     "rie_trading": 2178
+    },
+    "BNCB": {
+     "outstanding": 7629514,
+     "rie_trading": 4597076
+    },
+    "GPROB": {
+     "outstanding": 399305,
+     "rie_trading": 315028
+    },
+    "RDDTB": {
+     "outstanding": 5820,
+     "rie_trading": 4252
+    },
+    "CYPHB": {
+     "outstanding": 690686,
+     "rie_trading": 257900
+    },
+    "AMCB": {
+     "outstanding": 211679,
+     "rie_trading": 155057
+    },
+    "AGPUB": {
+     "outstanding": 538229,
+     "rie_trading": 515620
+    },
+    "PDDB": {
+     "outstanding": 21789,
+     "rie_trading": -38
+    },
+    "FWDIB": {
+     "outstanding": 162967,
+     "rie_trading": 150972
+    },
+    "SHAZB": {
+     "outstanding": 32038,
+     "rie_trading": 30600
+    },
+    "WENB": {
+     "outstanding": 65909,
+     "rie_trading": 52420
+    },
+    "ADBEB": {
+     "outstanding": 2153,
+     "rie_trading": 1940
+    },
+    "HPEB": {
+     "outstanding": 9245,
+     "rie_trading": 7619
+    },
+    "ZMB": {
+     "outstanding": 4004,
+     "rie_trading": 3283
+    },
+    "SECZB": {
+     "outstanding": 92931,
+     "rie_trading": 83341
+    },
+    "USDEB": {
+     "outstanding": 77560,
+     "rie_trading": 66021
+    },
+    "JPMB": {
+     "outstanding": 1350,
+     "rie_trading": 1136
+    },
+    "LLYB": {
+     "outstanding": 580,
+     "rie_trading": 416
+    },
+    "MDBB": {
+     "outstanding": 1260,
+     "rie_trading": 1039
+    },
+    "BBB": {
+     "outstanding": 64153,
+     "rie_trading": 53009
+    },
+    "PENGB": {
+     "outstanding": 9755,
+     "rie_trading": 8414
+    },
+    "UVXYB": {
+     "outstanding": 24524,
+     "rie_trading": 19843
+    },
+    "KSTRB": {
+     "outstanding": 171235,
+     "rie_trading": 163842
+    },
+    "BOTB": {
+     "outstanding": 27460,
+     "rie_trading": 22281
+    },
+    "TMFB": {
+     "outstanding": 13769,
+     "rie_trading": 10833
+    },
+    "VSTB": {
+     "outstanding": 5771,
+     "rie_trading": 4929
+    },
+    "BRKBB": {
+     "outstanding": 1158,
+     "rie_trading": 870
+    },
+    "BSPB": {
+     "outstanding": 8894,
+     "rie_trading": 7121
+    },
+    "SKDDB": {
+     "outstanding": 37874,
+     "rie_trading": 28858
+    },
+    "SKUUB": {
+     "outstanding": 32760,
+     "rie_trading": 28025
+    },
+    "GEVB": {
+     "outstanding": 616,
+     "rie_trading": 518
+    },
+    "APPB": {
+     "outstanding": 1817,
+     "rie_trading": 1312
+    },
+    "EWZB": {
+     "outstanding": 10606,
+     "rie_trading": 8082
+    },
+    "EWZSB": {
+     "outstanding": 32413,
+     "rie_trading": 24855
+    },
+    "NUB": {
+     "outstanding": 27978,
+     "rie_trading": 21200
+    },
+    "MELIB": {
+     "outstanding": 311,
+     "rie_trading": 251
+    },
+    "EWTB": {
+     "outstanding": 4311,
+     "rie_trading": 1992
+    },
+    "EWJB": {
+     "outstanding": 6721,
+     "rie_trading": 2798
+    },
+    "IWMB": {
+     "outstanding": 1272,
+     "rie_trading": 981
+    },
+    "ANTB": {
+     "outstanding": 104112,
+     "rie_trading": 75642
+    },
+    "FRHCB": {
+     "outstanding": 3410,
+     "rie_trading": 2878
+    },
+    "SOXXB": {
+     "outstanding": 3597,
+     "rie_trading": 2933
+    },
+    "IGVB": {
+     "outstanding": 3757,
+     "rie_trading": 2879
+    },
+    "ARTYB": {
+     "outstanding": 6686,
+     "rie_trading": 5187
+    },
+    "IBITB": {
+     "outstanding": 10541,
+     "rie_trading": 7983
+    }
+   }
   }
  ],
  "readings": [
