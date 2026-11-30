@@ -25,6 +25,12 @@
      "qty": 169266.2552,
      "read": "2026-11-28",
      "by": "weekly hand-read check in the founder’s browser, Fidelity page (Total bitcoin in fund, as of Nov-25-2026); approved by the founder 28 Nov 2026"
+    },
+    {
+     "date": "2026-11-27",
+     "qty": 168918.4947,
+     "read": "2026-11-30",
+     "by": "founder, Fidelity page (Total bitcoin in fund, as of Nov-27-2026)"
     }
    ]
   },
@@ -45,6 +51,12 @@
      "qty": 595951.261,
      "read": "2026-11-28",
      "by": "weekly hand-read check in the founder’s browser, Fidelity page (Total ether in fund, as of Nov-25-2026); approved by the founder 28 Nov 2026"
+    },
+    {
+     "date": "2026-11-27",
+     "qty": 593254.8239,
+     "read": "2026-11-30",
+     "by": "founder, Fidelity page (Total ether in fund, as of Nov-27-2026)"
     }
    ]
   },
