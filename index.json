@@ -6063,7 +6063,7 @@
    }
   }
  ],
- "updated": "2026-12-01T16:17:43.517Z",
+ "updated": "2026-12-01T19:11:17.806Z",
  "months": [
   {
    "month": "2026-09",
@@ -6082,6 +6082,15 @@
    "complete": true,
    "events": 226172,
    "bytes": 11617446
+  },
+  {
+   "month": "2026-11",
+   "file": "issuance-2026-11.json.gz",
+   "url": "https://github.com/aasiimwe006/cryptostatements-issuance/releases/download/issuance-2026-11/issuance-2026-11.json.gz",
+   "days": 30,
+   "complete": true,
+   "events": 242644,
+   "bytes": 12232180
   }
  ]
 }
