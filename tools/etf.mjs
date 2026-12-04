@@ -119,6 +119,15 @@ function wisdomtreeJson(text, ticker) {
   const date = String(h.dt || '').slice(0, 10); if (!/^\d{4}-\d{2}-\d{2}$/.test(date) || !(h.shares > 0)) throw new Error('unreadable figures');
   return { date, shares: null, qty: +h.shares, mv: h.marketValueBase || null };
 }
+/* r427 · Morgan Stanley's fund page loads holdings from its open JSON (no key), one block per language; the English block
+   is read: effective date MM/DD/YYYY, the bitcoin quantity and its market value. Added 4 Dec 2026 at the founder's request
+   after Farside's table showed MSBT as a twelfth US spot bitcoin fund. */
+function msimJson(text, desc = 'BITCOIN') {
+  const j = JSON.parse(text), c = j.en || Object.values(j)[0]; if (!c) throw new Error('no data block');
+  const h = (c.holdings || []).find(x => String(x.securityDescription || '').trim().toUpperCase() === desc); if (!h) throw new Error('no ' + desc);
+  const m = String(c.effectiveDate || h.effective_date || '').match(/^(\d{2})\/(\d{2})\/(\d{4})$/); if (!m || !(+h.quantity > 0)) throw new Error('unreadable figures');
+  return { date: m[3] + '-' + m[1] + '-' + m[2], shares: null, qty: +h.quantity, mv: num(h.marketValueBase) || null };
+}
 const GS3 = 'https://reporting-prod-20231113144948145500000003.s3.us-east-1.amazonaws.com/product-performance/';
 const FUNDS = [
   { id: 'IBIT', name: 'iShares Bitcoin Trust ETF', issuer: 'BlackRock (iShares)', asset: 'BTC',
@@ -131,6 +140,7 @@ const FUNDS = [
   { id: 'HODL', name: 'VanEck Bitcoin ETF', issuer: 'VanEck', asset: 'BTC', url: 'https://www.vaneck.com/us/en/investments/bitcoin-etf-hodl/downloads/holdings/', binary: true, parse: b => vaneckXlsx(b, 'Bitcoin') },
   { id: 'BTCO', name: 'Invesco Galaxy Bitcoin ETF', issuer: 'Invesco and Galaxy', asset: 'BTC', page: 'https://www.invesco.com/us/en/financial-products/etfs/invesco-galaxy-bitcoin-etf.html',
     url: 'https://dng-api.invesco.com/cache/v1/accounts/en_US/shareclasses/46091J101/holdings/fund?idType=cusip&productType=ETF', parse: t => invescoJson(t, 'PHYSICAL BITCOIN') },
+  { id: 'MSBT', name: 'Morgan Stanley Bitcoin Trust', issuer: 'Morgan Stanley Investment Management', asset: 'BTC', page: 'https://www.morganstanley.com/im/en-us/individual-investor/product-and-performance/etfs/digital-assets/morgan-stanley-bitcoin-trust.html', url: 'https://www.morganstanley.com/im/json/imwebdata/data/product/EF/100761/chart/etfTradeDateHoldingsCurrent.json', parse: t => msimJson(t) },
   { id: 'BTCW', name: 'WisdomTree Bitcoin Fund', issuer: 'WisdomTree', asset: 'BTC', page: 'https://www.wisdomtree.com/us/products/crypto/btcw', url: 'https://www.wisdomtree.com/api/fund-holdings/48684713', parse: t => wisdomtreeJson(t, 'BTC') },
   { id: 'ETHA', name: 'iShares Ethereum Trust ETF', issuer: 'BlackRock (iShares)', asset: 'ETH',
     url: 'https://www.ishares.com/us/products/337614/ishares-ethereum-trust-etf/latest-holdings.csv', parse: t => ishares(t, 'ETH') },
