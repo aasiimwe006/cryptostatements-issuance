@@ -6461,9 +6461,109 @@
      "unpause": 0
     }
    }
+  },
+  {
+   "date": "2026-12-06",
+   "file": "2026-12-06.json",
+   "url": "https://github.com/aasiimwe006/cryptostatements-issuance/releases/download/issuance-2026-12/2026-12-06.json",
+   "from": 26567425,
+   "to": 26574609,
+   "events": 6806,
+   "totals": {
+    "USDC": {
+     "issue": {
+      "n": 4420,
+      "sum": 275193943.0244068
+     },
+     "redeem": {
+      "n": 2289,
+      "sum": 275343315.93753254
+     },
+     "freeze": 0,
+     "unfreeze": 0,
+     "wipe": 0,
+     "pause": 0,
+     "unpause": 0
+    },
+    "USDT": {
+     "issue": {
+      "n": 0,
+      "sum": 0
+     },
+     "redeem": {
+      "n": 0,
+      "sum": 0
+     },
+     "freeze": 0,
+     "unfreeze": 0,
+     "wipe": 0,
+     "pause": 0,
+     "unpause": 0
+    },
+    "PAXG": {
+     "issue": {
+      "n": 4,
+      "sum": 13.632314999999998
+     },
+     "redeem": {
+      "n": 1,
+      "sum": 1.5
+     },
+     "freeze": 0,
+     "unfreeze": 0,
+     "wipe": 0,
+     "pause": 0,
+     "unpause": 0
+    },
+    "EURC": {
+     "issue": {
+      "n": 18,
+      "sum": 658054.421871
+     },
+     "redeem": {
+      "n": 8,
+      "sum": 1304811.962214
+     },
+     "freeze": 0,
+     "unfreeze": 0,
+     "wipe": 0,
+     "pause": 0,
+     "unpause": 0
+    },
+    "PYUSD": {
+     "issue": {
+      "n": 57,
+      "sum": 22578149.715253
+     },
+     "redeem": {
+      "n": 7,
+      "sum": 161680.404887
+     },
+     "freeze": 0,
+     "unfreeze": 0,
+     "wipe": 0,
+     "pause": 0,
+     "unpause": 0
+    },
+    "RLUSD": {
+     "issue": {
+      "n": 1,
+      "sum": 1200000
+     },
+     "redeem": {
+      "n": 1,
+      "sum": 7000000
+     },
+     "freeze": 0,
+     "unfreeze": 0,
+     "wipe": 0,
+     "pause": 0,
+     "unpause": 0
+    }
+   }
   }
  ],
- "updated": "2026-12-06T07:51:12.153Z",
+ "updated": "2026-12-07T08:37:14.288Z",
  "months": [
   {
    "month": "2026-09",
