@@ -1725,7 +1725,47 @@
     "ledger": 108822252,
     "node": "xrplcluster.com"
    }
+  },
+  {
+   "date": "2026-12-08",
+   "block": 26585062,
+   "time": "2026-12-08T11:02:11Z",
+   "rpc": "mainnet.infura.io",
+   "values": {
+    "USDC": 45796077935.03712,
+    "USDT": 80281603379.93002,
+    "PAXG": 442364.276803,
+    "EURC": 295686772.533465,
+    "PYUSD": 1410970680.327785,
+    "XAUT": 827417.63,
+    "BUIDL:0x7712": 166677047.577549,
+    "BUIDL:0x6a9d": 551742648.1451,
+    "RLUSD": 2092498836.3954847,
+    "XAUT:BSC": 14948.611535,
+    "USDT:TRON": 94176277220.3847,
+    "USDC:SOL": 8536511499.866937,
+    "USDT:SOL": 3839902948.497263,
+    "RLUSD:XRPL": 745495124.681521
+   },
+   "bsc": {
+    "block": 138135286,
+    "time": "2026-12-08T11:02:20Z",
+    "node": "bsc-rpc.publicnode.com"
+   },
+   "tron": {
+    "block": 88684392,
+    "time": "2026-12-08T11:02:18Z",
+    "node": "api.trongrid.io"
+   },
+   "solana": {
+    "slot": 478967629,
+    "node": "api.mainnet-beta.solana.com"
+   },
+   "xrpl": {
+    "ledger": 108846831,
+    "node": "xrplcluster.com"
+   }
   }
  ],
- "updated": "2026-12-07T08:37:21.117Z"
+ "updated": "2026-12-08T11:02:23.291Z"
 }
