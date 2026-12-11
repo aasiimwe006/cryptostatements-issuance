@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T10:03:51Z",
+ "generated": "2026-12-11T10:27:07Z",
  "note": "Context, not cause. Never combined with the derived direction score.",
  "jurisdictions": {
   "us": {
@@ -15,7 +15,7 @@
      "src": "https://fred.stlouisfed.org/series/DFEDTARU",
      "label": "Policy rate: federal funds target range",
      "shown": "3.75–4.00%",
-     "read_at": "2026-12-11T10:03:51Z"
+     "read_at": "2026-12-11T10:27:07Z"
     },
     "inflation": {
      "value": 2.95,
@@ -25,7 +25,7 @@
      "source": "World Bank WDI FP.CPI.TOTL.ZG",
      "src": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=USA",
      "label": "Inflation, consumer prices",
-     "read_at": "2026-12-11T10:03:51Z"
+     "read_at": "2026-12-11T10:27:07Z"
     },
     "reserves": {
      "value": 1385.45,
@@ -35,7 +35,7 @@
      "source": "World Bank WDI FI.RES.TOTL.CD",
      "src": "https://data.worldbank.org/indicator/FI.RES.TOTL.CD?locations=USA",
      "label": "Total reserves including gold",
-     "read_at": "2026-12-11T10:03:51Z"
+     "read_at": "2026-12-11T10:27:07Z"
     },
     "remittances": {
      "value": 0.03,
@@ -45,13 +45,37 @@
      "source": "World Bank WDI BX.TRF.PWKR.DT.GD.ZS",
      "src": "https://data.worldbank.org/indicator/BX.TRF.PWKR.DT.GD.ZS?locations=USA",
      "label": "Personal remittances received",
-     "read_at": "2026-12-11T10:03:51Z"
+     "read_at": "2026-12-11T10:27:07Z"
+    },
+    "debt": {
+     "value": 124.4,
+     "unit": "% of GDP",
+     "period": "2025",
+     "frequency": "annual",
+     "source": "IMF World Economic Outlook GGXWDG_NGDP (DataMapper API, read by hand: the IMF refuses GitHub's runner)",
+     "src": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/USA",
+     "label": "General government gross debt",
+     "read_at": "2026-12-11T10:10:00Z",
+     "approved": "founder, 11 Dec 2026",
+     "hand": true
     }
    }
   },
   "uae": {
    "iso3": "ARE",
    "indicators": {
+    "policy_rate": {
+     "value": 4.15,
+     "unit": "%",
+     "period": "2026-12-10",
+     "frequency": "as decided",
+     "source": "CBUAE press release, 9 Dec 2026: Base Rate raised 25 bp, from 3.9% to 4.15%, effective 10 Dec 2026",
+     "src": "https://www.centralbank.ae/media/nkrfmpuc/cbuae-raises-the-base-rate-by-25-basis-points-en.pdf",
+     "label": "Policy rate: CBUAE Base Rate (Overnight Deposit Facility)",
+     "read_at": "2026-12-11T10:10:00Z",
+     "approved": "founder, 11 Dec 2026",
+     "hand": true
+    },
     "inflation": {
      "value": 1.25,
      "unit": "% a year",
@@ -60,7 +84,7 @@
      "source": "World Bank WDI FP.CPI.TOTL.ZG",
      "src": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=ARE",
      "label": "Inflation, consumer prices",
-     "read_at": "2026-12-11T10:03:51Z"
+     "read_at": "2026-12-11T10:27:07Z"
     },
     "reserves": {
      "value": 292.32,
@@ -70,7 +94,19 @@
      "source": "World Bank WDI FI.RES.TOTL.CD",
      "src": "https://data.worldbank.org/indicator/FI.RES.TOTL.CD?locations=ARE",
      "label": "Total reserves including gold",
-     "read_at": "2026-12-11T10:03:51Z"
+     "read_at": "2026-12-11T10:27:07Z"
+    },
+    "debt": {
+     "value": 33.9,
+     "unit": "% of GDP",
+     "period": "2025",
+     "frequency": "annual",
+     "source": "IMF World Economic Outlook GGXWDG_NGDP (DataMapper API, read by hand: the IMF refuses GitHub's runner)",
+     "src": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/ARE",
+     "label": "General government gross debt",
+     "read_at": "2026-12-11T10:10:00Z",
+     "approved": "founder, 11 Dec 2026",
+     "hand": true
     }
    }
   },
@@ -85,7 +121,7 @@
      "source": "World Bank WDI FP.CPI.TOTL.ZG",
      "src": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=EUU",
      "label": "Inflation, consumer prices",
-     "read_at": "2026-12-11T10:03:51Z"
+     "read_at": "2026-12-11T10:27:07Z"
     },
     "remittances": {
      "value": 0.84,
@@ -95,7 +131,7 @@
      "source": "World Bank WDI BX.TRF.PWKR.DT.GD.ZS",
      "src": "https://data.worldbank.org/indicator/BX.TRF.PWKR.DT.GD.ZS?locations=EUU",
      "label": "Personal remittances received",
-     "read_at": "2026-12-11T10:03:51Z"
+     "read_at": "2026-12-11T10:27:07Z"
     }
    }
   },
@@ -110,7 +146,7 @@
      "source": "World Bank WDI FP.CPI.TOTL.ZG",
      "src": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=GBR",
      "label": "Inflation, consumer prices",
-     "read_at": "2026-12-11T10:03:51Z"
+     "read_at": "2026-12-11T10:27:07Z"
     },
     "reserves": {
      "value": 214.36,
@@ -120,7 +156,7 @@
      "source": "World Bank WDI FI.RES.TOTL.CD",
      "src": "https://data.worldbank.org/indicator/FI.RES.TOTL.CD?locations=GBR",
      "label": "Total reserves including gold",
-     "read_at": "2026-12-11T10:03:51Z"
+     "read_at": "2026-12-11T10:27:07Z"
     },
     "remittances": {
      "value": 0.13,
@@ -130,7 +166,19 @@
      "source": "World Bank WDI BX.TRF.PWKR.DT.GD.ZS",
      "src": "https://data.worldbank.org/indicator/BX.TRF.PWKR.DT.GD.ZS?locations=GBR",
      "label": "Personal remittances received",
-     "read_at": "2026-12-11T10:03:51Z"
+     "read_at": "2026-12-11T10:27:07Z"
+    },
+    "debt": {
+     "value": 102.1,
+     "unit": "% of GDP",
+     "period": "2025",
+     "frequency": "annual",
+     "source": "IMF World Economic Outlook GGXWDG_NGDP (DataMapper API, read by hand: the IMF refuses GitHub's runner)",
+     "src": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/GBR",
+     "label": "General government gross debt",
+     "read_at": "2026-12-11T10:10:00Z",
+     "approved": "founder, 11 Dec 2026",
+     "hand": true
     }
    }
   },
@@ -145,7 +193,7 @@
      "source": "World Bank WDI FP.CPI.TOTL.ZG",
      "src": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=HKG",
      "label": "Inflation, consumer prices",
-     "read_at": "2026-12-11T10:03:51Z"
+     "read_at": "2026-12-11T10:27:07Z"
     },
     "reserves": {
      "value": 425.55,
@@ -155,7 +203,7 @@
      "source": "World Bank WDI FI.RES.TOTL.CD",
      "src": "https://data.worldbank.org/indicator/FI.RES.TOTL.CD?locations=HKG",
      "label": "Total reserves including gold",
-     "read_at": "2026-12-11T10:03:51Z"
+     "read_at": "2026-12-11T10:27:07Z"
     },
     "remittances": {
      "value": 0.11,
@@ -165,7 +213,19 @@
      "source": "World Bank WDI BX.TRF.PWKR.DT.GD.ZS",
      "src": "https://data.worldbank.org/indicator/BX.TRF.PWKR.DT.GD.ZS?locations=HKG",
      "label": "Personal remittances received",
-     "read_at": "2026-12-11T10:03:51Z"
+     "read_at": "2026-12-11T10:27:07Z"
+    },
+    "debt": {
+     "value": 12.1,
+     "unit": "% of GDP",
+     "period": "2025",
+     "frequency": "annual",
+     "source": "IMF World Economic Outlook GGXWDG_NGDP (DataMapper API, read by hand: the IMF refuses GitHub's runner)",
+     "src": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/HKG",
+     "label": "General government gross debt",
+     "read_at": "2026-12-11T10:10:00Z",
+     "approved": "founder, 11 Dec 2026",
+     "hand": true
     }
    }
   },
@@ -180,7 +240,7 @@
      "source": "World Bank WDI FP.CPI.TOTL.ZG",
      "src": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=JPN",
      "label": "Inflation, consumer prices",
-     "read_at": "2026-12-11T10:03:51Z"
+     "read_at": "2026-12-11T10:27:07Z"
     },
     "reserves": {
      "value": 1371.4,
@@ -190,7 +250,7 @@
      "source": "World Bank WDI FI.RES.TOTL.CD",
      "src": "https://data.worldbank.org/indicator/FI.RES.TOTL.CD?locations=JPN",
      "label": "Total reserves including gold",
-     "read_at": "2026-12-11T10:03:51Z"
+     "read_at": "2026-12-11T10:27:07Z"
     },
     "remittances": {
      "value": 0.11,
@@ -200,7 +260,19 @@
      "source": "World Bank WDI BX.TRF.PWKR.DT.GD.ZS",
      "src": "https://data.worldbank.org/indicator/BX.TRF.PWKR.DT.GD.ZS?locations=JPN",
      "label": "Personal remittances received",
-     "read_at": "2026-12-11T10:03:51Z"
+     "read_at": "2026-12-11T10:27:07Z"
+    },
+    "debt": {
+     "value": 204.8,
+     "unit": "% of GDP",
+     "period": "2025",
+     "frequency": "annual",
+     "source": "IMF World Economic Outlook GGXWDG_NGDP (DataMapper API, read by hand: the IMF refuses GitHub's runner)",
+     "src": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/JPN",
+     "label": "General government gross debt",
+     "read_at": "2026-12-11T10:10:00Z",
+     "approved": "founder, 11 Dec 2026",
+     "hand": true
     }
    }
   },
@@ -215,7 +287,7 @@
      "source": "World Bank WDI FP.CPI.TOTL.ZG",
      "src": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=RUS",
      "label": "Inflation, consumer prices",
-     "read_at": "2026-12-11T10:03:51Z"
+     "read_at": "2026-12-11T10:27:07Z"
     },
     "reserves": {
      "value": 608.36,
@@ -225,7 +297,7 @@
      "source": "World Bank WDI FI.RES.TOTL.CD",
      "src": "https://data.worldbank.org/indicator/FI.RES.TOTL.CD?locations=RUS",
      "label": "Total reserves including gold",
-     "read_at": "2026-12-11T10:03:51Z"
+     "read_at": "2026-12-11T10:27:07Z"
     },
     "remittances": {
      "value": 0.06,
@@ -235,7 +307,19 @@
      "source": "World Bank WDI BX.TRF.PWKR.DT.GD.ZS",
      "src": "https://data.worldbank.org/indicator/BX.TRF.PWKR.DT.GD.ZS?locations=RUS",
      "label": "Personal remittances received",
-     "read_at": "2026-12-11T10:03:51Z"
+     "read_at": "2026-12-11T10:27:07Z"
+    },
+    "debt": {
+     "value": 16.6,
+     "unit": "% of GDP",
+     "period": "2025",
+     "frequency": "annual",
+     "source": "IMF World Economic Outlook GGXWDG_NGDP (DataMapper API, read by hand: the IMF refuses GitHub's runner)",
+     "src": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/RUS",
+     "label": "General government gross debt",
+     "read_at": "2026-12-11T10:10:00Z",
+     "approved": "founder, 11 Dec 2026",
+     "hand": true
     }
    }
   },
@@ -250,7 +334,7 @@
      "source": "World Bank WDI FP.CPI.TOTL.ZG",
      "src": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=CHN",
      "label": "Inflation, consumer prices",
-     "read_at": "2026-12-11T10:03:51Z"
+     "read_at": "2026-12-11T10:27:07Z"
     },
     "reserves": {
      "value": 3748.74,
@@ -260,7 +344,7 @@
      "source": "World Bank WDI FI.RES.TOTL.CD",
      "src": "https://data.worldbank.org/indicator/FI.RES.TOTL.CD?locations=CHN",
      "label": "Total reserves including gold",
-     "read_at": "2026-12-11T10:03:51Z"
+     "read_at": "2026-12-11T10:27:07Z"
     },
     "remittances": {
      "value": 0.15,
@@ -270,7 +354,19 @@
      "source": "World Bank WDI BX.TRF.PWKR.DT.GD.ZS",
      "src": "https://data.worldbank.org/indicator/BX.TRF.PWKR.DT.GD.ZS?locations=CHN",
      "label": "Personal remittances received",
-     "read_at": "2026-12-11T10:03:51Z"
+     "read_at": "2026-12-11T10:27:07Z"
+    },
+    "debt": {
+     "value": 98.6,
+     "unit": "% of GDP",
+     "period": "2025",
+     "frequency": "annual",
+     "source": "IMF World Economic Outlook GGXWDG_NGDP (DataMapper API, read by hand: the IMF refuses GitHub's runner)",
+     "src": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/CHN",
+     "label": "General government gross debt",
+     "read_at": "2026-12-11T10:10:00Z",
+     "approved": "founder, 11 Dec 2026",
+     "hand": true
     }
    }
   },
@@ -285,7 +381,7 @@
      "source": "World Bank WDI FP.CPI.TOTL.ZG",
      "src": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=SGP",
      "label": "Inflation, consumer prices",
-     "read_at": "2026-12-11T10:03:51Z"
+     "read_at": "2026-12-11T10:27:07Z"
     },
     "reserves": {
      "value": 432.11,
@@ -295,7 +391,19 @@
      "source": "World Bank WDI FI.RES.TOTL.CD",
      "src": "https://data.worldbank.org/indicator/FI.RES.TOTL.CD?locations=SGP",
      "label": "Total reserves including gold",
-     "read_at": "2026-12-11T10:03:51Z"
+     "read_at": "2026-12-11T10:27:07Z"
+    },
+    "debt": {
+     "value": 165.7,
+     "unit": "% of GDP",
+     "period": "2025",
+     "frequency": "annual",
+     "source": "IMF World Economic Outlook GGXWDG_NGDP (DataMapper API, read by hand: the IMF refuses GitHub's runner)",
+     "src": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/SGP",
+     "label": "General government gross debt",
+     "read_at": "2026-12-11T10:10:00Z",
+     "approved": "founder, 11 Dec 2026",
+     "hand": true
     }
    }
   },
@@ -310,7 +418,7 @@
      "source": "World Bank WDI FP.CPI.TOTL.ZG",
      "src": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=BRA",
      "label": "Inflation, consumer prices",
-     "read_at": "2026-12-11T10:03:51Z"
+     "read_at": "2026-12-11T10:27:07Z"
     },
     "reserves": {
      "value": 358.51,
@@ -320,7 +428,7 @@
      "source": "World Bank WDI FI.RES.TOTL.CD",
      "src": "https://data.worldbank.org/indicator/FI.RES.TOTL.CD?locations=BRA",
      "label": "Total reserves including gold",
-     "read_at": "2026-12-11T10:03:51Z"
+     "read_at": "2026-12-11T10:27:07Z"
     },
     "remittances": {
      "value": 0.21,
@@ -330,7 +438,19 @@
      "source": "World Bank WDI BX.TRF.PWKR.DT.GD.ZS",
      "src": "https://data.worldbank.org/indicator/BX.TRF.PWKR.DT.GD.ZS?locations=BRA",
      "label": "Personal remittances received",
-     "read_at": "2026-12-11T10:03:51Z"
+     "read_at": "2026-12-11T10:27:07Z"
+    },
+    "debt": {
+     "value": 93.3,
+     "unit": "% of GDP",
+     "period": "2025",
+     "frequency": "annual",
+     "source": "IMF World Economic Outlook GGXWDG_NGDP (DataMapper API, read by hand: the IMF refuses GitHub's runner)",
+     "src": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/BRA",
+     "label": "General government gross debt",
+     "read_at": "2026-12-11T10:10:00Z",
+     "approved": "founder, 11 Dec 2026",
+     "hand": true
     }
    }
   },
@@ -345,7 +465,7 @@
      "source": "World Bank WDI FP.CPI.TOTL.ZG",
      "src": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=IND",
      "label": "Inflation, consumer prices",
-     "read_at": "2026-12-11T10:03:51Z"
+     "read_at": "2026-12-11T10:27:07Z"
     },
     "reserves": {
      "value": 700.07,
@@ -355,7 +475,7 @@
      "source": "World Bank WDI FI.RES.TOTL.CD",
      "src": "https://data.worldbank.org/indicator/FI.RES.TOTL.CD?locations=IND",
      "label": "Total reserves including gold",
-     "read_at": "2026-12-11T10:03:51Z"
+     "read_at": "2026-12-11T10:27:07Z"
     },
     "remittances": {
      "value": 3.81,
@@ -365,13 +485,37 @@
      "source": "World Bank WDI BX.TRF.PWKR.DT.GD.ZS",
      "src": "https://data.worldbank.org/indicator/BX.TRF.PWKR.DT.GD.ZS?locations=IND",
      "label": "Personal remittances received",
-     "read_at": "2026-12-11T10:03:51Z"
+     "read_at": "2026-12-11T10:27:07Z"
+    },
+    "debt": {
+     "value": 84.3,
+     "unit": "% of GDP",
+     "period": "2025",
+     "frequency": "annual",
+     "source": "IMF World Economic Outlook GGXWDG_NGDP (DataMapper API, read by hand: the IMF refuses GitHub's runner)",
+     "src": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/IND",
+     "label": "General government gross debt",
+     "read_at": "2026-12-11T10:10:00Z",
+     "approved": "founder, 11 Dec 2026",
+     "hand": true
     }
    }
   },
   "ug": {
    "iso3": "UGA",
    "indicators": {
+    "policy_rate": {
+     "value": 12,
+     "unit": "%",
+     "period": "2026-11-09",
+     "frequency": "as decided",
+     "source": "Bank of Uganda, Monetary Policy Statement for November 2026: CBR maintained at 12 percent (MPC meeting of 9 Nov 2026)",
+     "src": "https://bou.or.ug/uploads/MPS_November_2026_e6a59d9364.pdf",
+     "label": "Policy rate: Bank of Uganda Central Bank Rate",
+     "read_at": "2026-12-11T10:10:00Z",
+     "approved": "founder, 11 Dec 2026",
+     "hand": true
+    },
     "inflation": {
      "value": 3.58,
      "unit": "% a year",
@@ -380,7 +524,7 @@
      "source": "World Bank WDI FP.CPI.TOTL.ZG",
      "src": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=UGA",
      "label": "Inflation, consumer prices",
-     "read_at": "2026-12-11T10:03:51Z"
+     "read_at": "2026-12-11T10:27:07Z"
     },
     "reserves": {
      "value": 3.48,
@@ -390,7 +534,7 @@
      "source": "World Bank WDI FI.RES.TOTL.CD",
      "src": "https://data.worldbank.org/indicator/FI.RES.TOTL.CD?locations=UGA",
      "label": "Total reserves including gold",
-     "read_at": "2026-12-11T10:03:51Z"
+     "read_at": "2026-12-11T10:27:07Z"
     },
     "remittances": {
      "value": 4.51,
@@ -400,7 +544,19 @@
      "source": "World Bank WDI BX.TRF.PWKR.DT.GD.ZS",
      "src": "https://data.worldbank.org/indicator/BX.TRF.PWKR.DT.GD.ZS?locations=UGA",
      "label": "Personal remittances received",
-     "read_at": "2026-12-11T10:03:51Z"
+     "read_at": "2026-12-11T10:27:07Z"
+    },
+    "debt": {
+     "value": 53.2,
+     "unit": "% of GDP",
+     "period": "2025",
+     "frequency": "annual",
+     "source": "IMF World Economic Outlook GGXWDG_NGDP (DataMapper API, read by hand: the IMF refuses GitHub's runner)",
+     "src": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/UGA",
+     "label": "General government gross debt",
+     "read_at": "2026-12-11T10:10:00Z",
+     "approved": "founder, 11 Dec 2026",
+     "hand": true
     }
    }
   }
