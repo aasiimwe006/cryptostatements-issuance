@@ -4,12 +4,14 @@ name: Macro context for the Jurisdiction page
 # record as context, never as a cause and never combined with the derived score. Weekly: the World Bank and
 # IMF figures are annual and the FOMC range changes only at a meeting. A push to a macro-jur-* branch runs the
 # reads as a check and commits nothing, so the first reads can be shown to the founder before the job is merged.
+# r457: a merge to main that changes the approved hand reads (macro_hand.json) or the job runs it at once.
 on:
   schedule:
     - cron: '17 5 * * 1'
   workflow_dispatch:
   push:
-    branches: ['macro-jur-*']
+    branches: ['macro-jur-*', 'main']
+    paths: ['macro_hand.json', 'tools/macro_jur.mjs', '.github/workflows/macro_jur.yml']
 permissions:
   contents: write
 concurrency:
