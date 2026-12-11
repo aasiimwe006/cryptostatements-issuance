@@ -10,7 +10,9 @@
      remittances    World Bank WDI BX.TRF.PWKR.DT.GD.ZS  personal remittances received, % of GDP (annual)
      debt           IMF WEO GGXWDG_NGDP (DataMapper)     general government gross debt, % of GDP (annual);
                     the WEO carries projections, so only years before the current one are taken, and the
-                    latest of those may still be an IMF estimate: the entry says so
+                    latest of those may still be an IMF estimate: the entry says so. The IMF refused GitHub's
+                    runner (HTTP 403) on the first run, 11 Dec 2026; while it does, debt is read by hand into
+                    macro_hand.json like a policy rate, and the job is not disguised to get past it
      policy rate    United States: the FOMC target range from FRED (DFEDTARL, DFEDTARU), read from FRED's
                     public CSV, no key. Elsewhere: read by hand from the central bank's own page into
                     macro_hand.json, each value approved by the founder before it is filed; never estimated.
@@ -31,8 +33,14 @@ const WB = {
 };
 const log = [];
 const say = m => { log.push(m); console.log(m); };
-async function get(url, as = 'json') {
-  const r = await fetch(url, { signal: AbortSignal.timeout(30000), headers: { accept: as === 'json' ? 'application/json' : 'text/csv' } });
+async function get(url, as = 'json', tries = 2) {
+  try { return await get1(url, as); }
+  catch (e) { if (tries > 1 && !/HTTP 4\d\d/.test(e.message)) { await new Promise(r => setTimeout(r, 5000)); return get(url, as, tries - 1); } throw e; }
+}
+/* the World Bank answered inflation in 25 s but timed out at 30 s for reserves and remittances on the first run
+   (11 Dec 2026), so each read waits 90 s and is tried once more; a refusal (HTTP 4xx) is not retried */
+async function get1(url, as) {
+  const r = await fetch(url, { signal: AbortSignal.timeout(90000), headers: { accept: as === 'json' ? 'application/json' : 'text/csv' } });
   if (!r.ok) throw new Error(new URL(url).host + ' HTTP ' + r.status);
   return as === 'json' ? r.json() : r.text();
 }
@@ -90,18 +98,21 @@ try { const r = await imfDebt(); for (const [c, e] of Object.entries(r)) put(byI
 catch (e) { say(`debt: not read (${e.message}); last values kept`); }
 try { put('us', 'policy_rate', await fomcRange()); say('policy_rate us: read'); }
 catch (e) { say(`policy_rate us: not read (${e.message}); last value kept`); }
-/* hand-read policy rates, each approved by the founder (macro_hand.json); a hand entry is never overwritten here */
+/* hand reads, each approved by the founder (macro_hand.json): a policy rate outside the US, or a figure whose source
+   refuses the runner. A hand entry fills only what the job could not read this run; it never replaces a fresh read. */
+const KINDS = ['policy_rate', 'inflation', 'reserves', 'remittances', 'debt'];
 for (const h of hand.entries || []) {
-  if (!JUR[h.id] || h.indicator !== 'policy_rate' || !h.approved || !isFinite(+h.value) || !h.src) { say('hand entry skipped: ' + JSON.stringify(h).slice(0, 120)); continue; }
-  (fresh[h.id] = fresh[h.id] || {}).policy_rate = { value: +h.value, unit: '%', period: h.period, frequency: 'as decided', source: h.source, src: h.src,
-    label: 'Policy rate', read_at: h.read_at, approved: h.approved, hand: true };
+  if (!JUR[h.id] || !KINDS.includes(h.indicator) || !h.approved || !isFinite(+h.value) || !h.src) { say('hand entry skipped: ' + JSON.stringify(h).slice(0, 120)); continue; }
+  const f = (fresh[h.id] = fresh[h.id] || {}); if (f[h.indicator]) continue;
+  f[h.indicator] = { value: +h.value, unit: h.unit || '%', period: h.period, frequency: h.frequency || 'as published', source: h.source, src: h.src,
+    label: h.label || h.indicator, read_at: h.read_at, approved: h.approved, hand: true };
 }
 
 const jurisdictions = {};
 for (const [id, iso] of Object.entries(JUR)) {
   const old = (prev.jurisdictions[id] || {}).indicators || {}, now = fresh[id] || {};
   const indicators = {};
-  for (const k of ['policy_rate', 'inflation', 'reserves', 'remittances', 'debt']) {
+  for (const k of KINDS) {
     if (now[k]) indicators[k] = now[k];
     else if (old[k]) indicators[k] = Object.assign({}, old[k], { stale: true });
   }
