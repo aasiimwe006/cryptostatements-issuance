@@ -1,0 +1,4 @@
+{
+ "note": "Policy rates read by hand from each central bank\u2019s own page. Each entry: id, indicator \"policy_rate\", value, period (decision date), source, src, read_at, approved (founder, date). Filed only after the founder approves the value.",
+ "entries": []
+}

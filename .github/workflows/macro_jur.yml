@@ -1,0 +1,40 @@
+name: Macro context for the Jurisdiction page
+# r455 (Jurisdiction page, Phase 2, founder 11 Dec 2026): five macro indicators per scored jurisdiction from
+# the World Bank, the IMF and FRED's public CSV (no keys), written to macro_jur.json beside a jurisdiction's
+# record as context, never as a cause and never combined with the derived score. Weekly: the World Bank and
+# IMF figures are annual and the FOMC range changes only at a meeting. A push to a macro-jur-* branch runs the
+# reads as a check and commits nothing, so the first reads can be shown to the founder before the job is merged.
+on:
+  schedule:
+    - cron: '17 5 * * 1'
+  workflow_dispatch:
+  push:
+    branches: ['macro-jur-*']
+permissions:
+  contents: write
+concurrency:
+  group: issuance
+  cancel-in-progress: false
+jobs:
+  macro:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Macro context from the World Bank, the IMF and FRED (r455)
+        run: node tools/macro_jur.mjs
+      - name: Show what was read
+        run: cat macro_jur.json
+      - name: Commit macro_jur.json (main only)
+        if: github.ref == 'refs/heads/main'
+        run: |
+          git config user.name "issuance-archive"
+          git config user.email "actions@users.noreply.github.com"
+          git add macro_jur.json
+          if git diff --cached --quiet; then echo "macro_jur.json unchanged"; exit 0; fi
+          git commit -m "Macro context: $(date -u +%Y-%m-%dT%H:%MZ)"
+          git pull --rebase
+          git push
