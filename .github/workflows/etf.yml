@@ -1,0 +1,36 @@
+name: Spot ETF holdings, evening run
+# r453 (founder, 11 Dec 2026): a second daily read of the issuers' own ETF holdings files, at 19:47 UTC
+# (22:47 Kampala). The daily archive is scheduled for 00:23 UTC, but GitHub has started it anywhere from
+# 01:13 to 21:43 UTC and skipped 3 Dec 2026, so on some days it read before a fund had posted that day's file
+# and the flow had gaps (7 of 11 days, 24 Nov to 9 Dec, missing a file for at least one of the five summed
+# funds). By 19:47 UTC each US fund has posted the previous trading day's file. tools/etf.mjs appends a row
+# only for an as-of date it does not hold, so running it twice a day never duplicates or alters a row.
+on:
+  schedule:
+    - cron: '47 19 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: issuance
+  cancel-in-progress: false
+jobs:
+  etf:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Spot ETF holdings from the issuers' own files (r282, second run r453)
+        run: node tools/etf.mjs
+      - name: Commit etf.json
+        run: |
+          git config user.name "issuance-archive"
+          git config user.email "actions@users.noreply.github.com"
+          git add etf.json
+          if git diff --cached --quiet; then echo "etf.json unchanged"; exit 0; fi
+          git commit -m "ETF: evening run $(date -u +%Y-%m-%dT%H:%MZ)"
+          git pull --rebase
+          git push
