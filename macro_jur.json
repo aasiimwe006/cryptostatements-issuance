@@ -1,0 +1,415 @@
+{
+ "generated": "2026-12-11T10:03:51Z",
+ "note": "Context, not cause. Never combined with the derived direction score.",
+ "jurisdictions": {
+  "us": {
+   "iso3": "USA",
+   "indicators": {
+    "policy_rate": {
+     "value": 4,
+     "low": 3.75,
+     "unit": "% (upper bound of the target range)",
+     "period": "2026-12-09",
+     "frequency": "daily",
+     "source": "Federal Reserve, FOMC target range, via FRED DFEDTARL / DFEDTARU",
+     "src": "https://fred.stlouisfed.org/series/DFEDTARU",
+     "label": "Policy rate: federal funds target range",
+     "shown": "3.75–4.00%",
+     "read_at": "2026-12-11T10:03:51Z"
+    },
+    "inflation": {
+     "value": 2.95,
+     "unit": "% a year",
+     "period": "2024",
+     "frequency": "annual",
+     "source": "World Bank WDI FP.CPI.TOTL.ZG",
+     "src": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=USA",
+     "label": "Inflation, consumer prices",
+     "read_at": "2026-12-11T10:03:51Z"
+    },
+    "reserves": {
+     "value": 1385.45,
+     "unit": "US$ bn",
+     "period": "2025",
+     "frequency": "annual",
+     "source": "World Bank WDI FI.RES.TOTL.CD",
+     "src": "https://data.worldbank.org/indicator/FI.RES.TOTL.CD?locations=USA",
+     "label": "Total reserves including gold",
+     "read_at": "2026-12-11T10:03:51Z"
+    },
+    "remittances": {
+     "value": 0.03,
+     "unit": "% of GDP",
+     "period": "2025",
+     "frequency": "annual",
+     "source": "World Bank WDI BX.TRF.PWKR.DT.GD.ZS",
+     "src": "https://data.worldbank.org/indicator/BX.TRF.PWKR.DT.GD.ZS?locations=USA",
+     "label": "Personal remittances received",
+     "read_at": "2026-12-11T10:03:51Z"
+    }
+   }
+  },
+  "uae": {
+   "iso3": "ARE",
+   "indicators": {
+    "inflation": {
+     "value": 1.25,
+     "unit": "% a year",
+     "period": "2025",
+     "frequency": "annual",
+     "source": "World Bank WDI FP.CPI.TOTL.ZG",
+     "src": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=ARE",
+     "label": "Inflation, consumer prices",
+     "read_at": "2026-12-11T10:03:51Z"
+    },
+    "reserves": {
+     "value": 292.32,
+     "unit": "US$ bn",
+     "period": "2025",
+     "frequency": "annual",
+     "source": "World Bank WDI FI.RES.TOTL.CD",
+     "src": "https://data.worldbank.org/indicator/FI.RES.TOTL.CD?locations=ARE",
+     "label": "Total reserves including gold",
+     "read_at": "2026-12-11T10:03:51Z"
+    }
+   }
+  },
+  "eu": {
+   "iso3": "EUU",
+   "indicators": {
+    "inflation": {
+     "value": 2.47,
+     "unit": "% a year",
+     "period": "2025",
+     "frequency": "annual",
+     "source": "World Bank WDI FP.CPI.TOTL.ZG",
+     "src": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=EUU",
+     "label": "Inflation, consumer prices",
+     "read_at": "2026-12-11T10:03:51Z"
+    },
+    "remittances": {
+     "value": 0.84,
+     "unit": "% of GDP",
+     "period": "2025",
+     "frequency": "annual",
+     "source": "World Bank WDI BX.TRF.PWKR.DT.GD.ZS",
+     "src": "https://data.worldbank.org/indicator/BX.TRF.PWKR.DT.GD.ZS?locations=EUU",
+     "label": "Personal remittances received",
+     "read_at": "2026-12-11T10:03:51Z"
+    }
+   }
+  },
+  "uk": {
+   "iso3": "GBR",
+   "indicators": {
+    "inflation": {
+     "value": 3.88,
+     "unit": "% a year",
+     "period": "2025",
+     "frequency": "annual",
+     "source": "World Bank WDI FP.CPI.TOTL.ZG",
+     "src": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=GBR",
+     "label": "Inflation, consumer prices",
+     "read_at": "2026-12-11T10:03:51Z"
+    },
+    "reserves": {
+     "value": 214.36,
+     "unit": "US$ bn",
+     "period": "2025",
+     "frequency": "annual",
+     "source": "World Bank WDI FI.RES.TOTL.CD",
+     "src": "https://data.worldbank.org/indicator/FI.RES.TOTL.CD?locations=GBR",
+     "label": "Total reserves including gold",
+     "read_at": "2026-12-11T10:03:51Z"
+    },
+    "remittances": {
+     "value": 0.13,
+     "unit": "% of GDP",
+     "period": "2025",
+     "frequency": "annual",
+     "source": "World Bank WDI BX.TRF.PWKR.DT.GD.ZS",
+     "src": "https://data.worldbank.org/indicator/BX.TRF.PWKR.DT.GD.ZS?locations=GBR",
+     "label": "Personal remittances received",
+     "read_at": "2026-12-11T10:03:51Z"
+    }
+   }
+  },
+  "hk": {
+   "iso3": "HKG",
+   "indicators": {
+    "inflation": {
+     "value": 1.44,
+     "unit": "% a year",
+     "period": "2025",
+     "frequency": "annual",
+     "source": "World Bank WDI FP.CPI.TOTL.ZG",
+     "src": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=HKG",
+     "label": "Inflation, consumer prices",
+     "read_at": "2026-12-11T10:03:51Z"
+    },
+    "reserves": {
+     "value": 425.55,
+     "unit": "US$ bn",
+     "period": "2023",
+     "frequency": "annual",
+     "source": "World Bank WDI FI.RES.TOTL.CD",
+     "src": "https://data.worldbank.org/indicator/FI.RES.TOTL.CD?locations=HKG",
+     "label": "Total reserves including gold",
+     "read_at": "2026-12-11T10:03:51Z"
+    },
+    "remittances": {
+     "value": 0.11,
+     "unit": "% of GDP",
+     "period": "2025",
+     "frequency": "annual",
+     "source": "World Bank WDI BX.TRF.PWKR.DT.GD.ZS",
+     "src": "https://data.worldbank.org/indicator/BX.TRF.PWKR.DT.GD.ZS?locations=HKG",
+     "label": "Personal remittances received",
+     "read_at": "2026-12-11T10:03:51Z"
+    }
+   }
+  },
+  "jp": {
+   "iso3": "JPN",
+   "indicators": {
+    "inflation": {
+     "value": 3.17,
+     "unit": "% a year",
+     "period": "2025",
+     "frequency": "annual",
+     "source": "World Bank WDI FP.CPI.TOTL.ZG",
+     "src": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=JPN",
+     "label": "Inflation, consumer prices",
+     "read_at": "2026-12-11T10:03:51Z"
+    },
+    "reserves": {
+     "value": 1371.4,
+     "unit": "US$ bn",
+     "period": "2025",
+     "frequency": "annual",
+     "source": "World Bank WDI FI.RES.TOTL.CD",
+     "src": "https://data.worldbank.org/indicator/FI.RES.TOTL.CD?locations=JPN",
+     "label": "Total reserves including gold",
+     "read_at": "2026-12-11T10:03:51Z"
+    },
+    "remittances": {
+     "value": 0.11,
+     "unit": "% of GDP",
+     "period": "2025",
+     "frequency": "annual",
+     "source": "World Bank WDI BX.TRF.PWKR.DT.GD.ZS",
+     "src": "https://data.worldbank.org/indicator/BX.TRF.PWKR.DT.GD.ZS?locations=JPN",
+     "label": "Personal remittances received",
+     "read_at": "2026-12-11T10:03:51Z"
+    }
+   }
+  },
+  "ru": {
+   "iso3": "RUS",
+   "indicators": {
+    "inflation": {
+     "value": 8.72,
+     "unit": "% a year",
+     "period": "2025",
+     "frequency": "annual",
+     "source": "World Bank WDI FP.CPI.TOTL.ZG",
+     "src": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=RUS",
+     "label": "Inflation, consumer prices",
+     "read_at": "2026-12-11T10:03:51Z"
+    },
+    "reserves": {
+     "value": 608.36,
+     "unit": "US$ bn",
+     "period": "2024",
+     "frequency": "annual",
+     "source": "World Bank WDI FI.RES.TOTL.CD",
+     "src": "https://data.worldbank.org/indicator/FI.RES.TOTL.CD?locations=RUS",
+     "label": "Total reserves including gold",
+     "read_at": "2026-12-11T10:03:51Z"
+    },
+    "remittances": {
+     "value": 0.06,
+     "unit": "% of GDP",
+     "period": "2025",
+     "frequency": "annual",
+     "source": "World Bank WDI BX.TRF.PWKR.DT.GD.ZS",
+     "src": "https://data.worldbank.org/indicator/BX.TRF.PWKR.DT.GD.ZS?locations=RUS",
+     "label": "Personal remittances received",
+     "read_at": "2026-12-11T10:03:51Z"
+    }
+   }
+  },
+  "cn": {
+   "iso3": "CHN",
+   "indicators": {
+    "inflation": {
+     "value": 0.06,
+     "unit": "% a year",
+     "period": "2025",
+     "frequency": "annual",
+     "source": "World Bank WDI FP.CPI.TOTL.ZG",
+     "src": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=CHN",
+     "label": "Inflation, consumer prices",
+     "read_at": "2026-12-11T10:03:51Z"
+    },
+    "reserves": {
+     "value": 3748.74,
+     "unit": "US$ bn",
+     "period": "2025",
+     "frequency": "annual",
+     "source": "World Bank WDI FI.RES.TOTL.CD",
+     "src": "https://data.worldbank.org/indicator/FI.RES.TOTL.CD?locations=CHN",
+     "label": "Total reserves including gold",
+     "read_at": "2026-12-11T10:03:51Z"
+    },
+    "remittances": {
+     "value": 0.15,
+     "unit": "% of GDP",
+     "period": "2025",
+     "frequency": "annual",
+     "source": "World Bank WDI BX.TRF.PWKR.DT.GD.ZS",
+     "src": "https://data.worldbank.org/indicator/BX.TRF.PWKR.DT.GD.ZS?locations=CHN",
+     "label": "Personal remittances received",
+     "read_at": "2026-12-11T10:03:51Z"
+    }
+   }
+  },
+  "sg": {
+   "iso3": "SGP",
+   "indicators": {
+    "inflation": {
+     "value": 0.9,
+     "unit": "% a year",
+     "period": "2025",
+     "frequency": "annual",
+     "source": "World Bank WDI FP.CPI.TOTL.ZG",
+     "src": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=SGP",
+     "label": "Inflation, consumer prices",
+     "read_at": "2026-12-11T10:03:51Z"
+    },
+    "reserves": {
+     "value": 432.11,
+     "unit": "US$ bn",
+     "period": "2025",
+     "frequency": "annual",
+     "source": "World Bank WDI FI.RES.TOTL.CD",
+     "src": "https://data.worldbank.org/indicator/FI.RES.TOTL.CD?locations=SGP",
+     "label": "Total reserves including gold",
+     "read_at": "2026-12-11T10:03:51Z"
+    }
+   }
+  },
+  "br": {
+   "iso3": "BRA",
+   "indicators": {
+    "inflation": {
+     "value": 5.02,
+     "unit": "% a year",
+     "period": "2025",
+     "frequency": "annual",
+     "source": "World Bank WDI FP.CPI.TOTL.ZG",
+     "src": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=BRA",
+     "label": "Inflation, consumer prices",
+     "read_at": "2026-12-11T10:03:51Z"
+    },
+    "reserves": {
+     "value": 358.51,
+     "unit": "US$ bn",
+     "period": "2025",
+     "frequency": "annual",
+     "source": "World Bank WDI FI.RES.TOTL.CD",
+     "src": "https://data.worldbank.org/indicator/FI.RES.TOTL.CD?locations=BRA",
+     "label": "Total reserves including gold",
+     "read_at": "2026-12-11T10:03:51Z"
+    },
+    "remittances": {
+     "value": 0.21,
+     "unit": "% of GDP",
+     "period": "2025",
+     "frequency": "annual",
+     "source": "World Bank WDI BX.TRF.PWKR.DT.GD.ZS",
+     "src": "https://data.worldbank.org/indicator/BX.TRF.PWKR.DT.GD.ZS?locations=BRA",
+     "label": "Personal remittances received",
+     "read_at": "2026-12-11T10:03:51Z"
+    }
+   }
+  },
+  "in": {
+   "iso3": "IND",
+   "indicators": {
+    "inflation": {
+     "value": 2.4,
+     "unit": "% a year",
+     "period": "2025",
+     "frequency": "annual",
+     "source": "World Bank WDI FP.CPI.TOTL.ZG",
+     "src": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=IND",
+     "label": "Inflation, consumer prices",
+     "read_at": "2026-12-11T10:03:51Z"
+    },
+    "reserves": {
+     "value": 700.07,
+     "unit": "US$ bn",
+     "period": "2025",
+     "frequency": "annual",
+     "source": "World Bank WDI FI.RES.TOTL.CD",
+     "src": "https://data.worldbank.org/indicator/FI.RES.TOTL.CD?locations=IND",
+     "label": "Total reserves including gold",
+     "read_at": "2026-12-11T10:03:51Z"
+    },
+    "remittances": {
+     "value": 3.81,
+     "unit": "% of GDP",
+     "period": "2025",
+     "frequency": "annual",
+     "source": "World Bank WDI BX.TRF.PWKR.DT.GD.ZS",
+     "src": "https://data.worldbank.org/indicator/BX.TRF.PWKR.DT.GD.ZS?locations=IND",
+     "label": "Personal remittances received",
+     "read_at": "2026-12-11T10:03:51Z"
+    }
+   }
+  },
+  "ug": {
+   "iso3": "UGA",
+   "indicators": {
+    "inflation": {
+     "value": 3.58,
+     "unit": "% a year",
+     "period": "2025",
+     "frequency": "annual",
+     "source": "World Bank WDI FP.CPI.TOTL.ZG",
+     "src": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=UGA",
+     "label": "Inflation, consumer prices",
+     "read_at": "2026-12-11T10:03:51Z"
+    },
+    "reserves": {
+     "value": 3.48,
+     "unit": "US$ bn",
+     "period": "2024",
+     "frequency": "annual",
+     "source": "World Bank WDI FI.RES.TOTL.CD",
+     "src": "https://data.worldbank.org/indicator/FI.RES.TOTL.CD?locations=UGA",
+     "label": "Total reserves including gold",
+     "read_at": "2026-12-11T10:03:51Z"
+    },
+    "remittances": {
+     "value": 4.51,
+     "unit": "% of GDP",
+     "period": "2025",
+     "frequency": "annual",
+     "source": "World Bank WDI BX.TRF.PWKR.DT.GD.ZS",
+     "src": "https://data.worldbank.org/indicator/BX.TRF.PWKR.DT.GD.ZS?locations=UGA",
+     "label": "Personal remittances received",
+     "read_at": "2026-12-11T10:03:51Z"
+    }
+   }
+  }
+ },
+ "log": [
+  "inflation: 12 of 12 read",
+  "reserves: 11 of 12 read",
+  "remittances: 10 of 12 read",
+  "debt: not read (www.imf.org HTTP 403); last values kept",
+  "policy_rate us: read"
+ ]
+}
