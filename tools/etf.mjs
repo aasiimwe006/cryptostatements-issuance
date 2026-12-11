@@ -46,9 +46,24 @@ function grayscale(html, label) {
   const date = mdy(L.slice(k, k + 4).join(' ')), qty = num(after(L, label, k)), shares = num(after(L, 'SHARES OUTSTANDING', k)), mv = num(String(after(L, 'ASSETS UNDER MANAGEMENT (NON-GAAP)', k) || '').replace('$', ''));
   if (!date || !(qty > 0)) throw new Error('unreadable figures'); return { date, shares: shares || null, qty, mv: mv || null };
 }
-/* Bitwise's BITB page: "Fund Holdings / Data as of MM/DD/YYYY", the holding row after the header row; "Fund Details" for shares. */
+/* Bitwise's fund pages. r453 (11 Dec 2026): Bitwise moved BITB and ETHW to bitwiseetfs.com (bitbetf.com and ethwetf.com now
+   redirect there) and changed the layout, so the old reader found "no dated Fund Holdings" from 13 Nov. The new page, in its
+   server HTML: "Holdings / Data as of: MM/DD/YYYY", then a table Name, Ticker, Asset in Trust, Market Value, Asset per Share,
+   Weight; the fund's row reads e.g. BITCOIN, BTC, 33,783.99, $1,602,838,964.77. "Product Details / Data as of" carries shares
+   outstanding, often a day older than the holdings: shares are kept only when both dates match. The old layout ("Fund
+   Holdings", "Bitcoin in Trust", "Fund Details") is still read if it comes back. */
 function bitwise(html, rowName = 'BITCOIN', qtyLabel = 'Bitcoin in Trust') {
-  const L = htmlLines(html), h = anchor(L, 'Fund Holdings'); if (h < 0) throw new Error('no dated Fund Holdings');
+  const L = htmlLines(html);
+  let h = anchor(L, 'Holdings');
+  if (h >= 0) {
+    const date = mdy(L.slice(h, h + 4).join(' ')), row = L.indexOf(rowName, h);
+    if (row < 0) throw new Error('no ' + rowName + ' row under Holdings');
+    const qty = num(L[row + 2]), mv = num(String(L[row + 3] || '').replace('$', ''));
+    const d = anchor(L, 'Product Details'), dd = d >= 0 ? mdy(L.slice(d, d + 4).join(' ')) : null;
+    const shares = d >= 0 && dd === date ? num(after(L, 'Shares Outstanding', d)) : null;
+    if (!date || !(qty > 0)) throw new Error('unreadable figures'); return { date, shares: shares || null, qty, mv: mv || null };
+  }
+  h = anchor(L, 'Fund Holdings'); if (h < 0) throw new Error('no dated Holdings');
   const date = mdy(L.slice(h, h + 4).join(' ')), row = L.indexOf(rowName, h), qty = num(after(L, qtyLabel, row)), mv = num(String(after(L, 'Market Value', row) || '').replace('$', ''));
   const d = anchor(L, 'Fund Details'), shares = d >= 0 ? num(after(L, 'Shares Outstanding', d)) : null;
   if (!date || !(qty > 0)) throw new Error('unreadable figures'); return { date, shares: shares || null, qty, mv: mv || null };
@@ -136,7 +151,7 @@ const FUNDS = [
   { id: 'BTC', name: 'Grayscale Bitcoin Mini Trust ETF', issuer: 'Grayscale', asset: 'BTC', page: 'https://etfs.grayscale.com/btc', url: GS3 + '9ba286d6-3067-4153-b430-81d9d7a25696.xlsx', binary: true, parse: b => grayscaleXlsx(b, 'BTC') },
   { id: 'ARKB', name: 'ARK 21Shares Bitcoin ETF', issuer: 'ARK Invest and 21Shares', asset: 'BTC',
     url: 'https://assets.ark-funds.com/fund-documents/funds-etf-csv/ARK_21SHARES_BITCOIN_ETF_ARKB_HOLDINGS.csv', parse: t => arkCsv(t, 'BTC') },
-  { id: 'BITB', name: 'Bitwise Bitcoin ETF', issuer: 'Bitwise', asset: 'BTC', url: 'https://bitbetf.com/', parse: bitwise },
+  { id: 'BITB', name: 'Bitwise Bitcoin ETF', issuer: 'Bitwise', asset: 'BTC', url: 'https://www.bitwiseetfs.com/single-asset/bitb', parse: bitwise },
   { id: 'HODL', name: 'VanEck Bitcoin ETF', issuer: 'VanEck', asset: 'BTC', url: 'https://www.vaneck.com/us/en/investments/bitcoin-etf-hodl/downloads/holdings/', binary: true, parse: b => vaneckXlsx(b, 'Bitcoin') },
   { id: 'BTCO', name: 'Invesco Galaxy Bitcoin ETF', issuer: 'Invesco and Galaxy', asset: 'BTC', page: 'https://www.invesco.com/us/en/financial-products/etfs/invesco-galaxy-bitcoin-etf.html',
     url: 'https://dng-api.invesco.com/cache/v1/accounts/en_US/shareclasses/46091J101/holdings/fund?idType=cusip&productType=ETF', parse: t => invescoJson(t, 'PHYSICAL BITCOIN') },
@@ -145,7 +160,7 @@ const FUNDS = [
   { id: 'ETHA', name: 'iShares Ethereum Trust ETF', issuer: 'BlackRock (iShares)', asset: 'ETH',
     url: 'https://www.ishares.com/us/products/337614/ishares-ethereum-trust-etf/latest-holdings.csv', parse: t => ishares(t, 'ETH') },
   { id: 'ETHE', name: 'Grayscale Ethereum Staking ETF', issuer: 'Grayscale', asset: 'ETH', page: 'https://etfs.grayscale.com/ethe', url: GS3 + '585fdb73-c55c-40cd-bb35-e1b532d72e70.xlsx', binary: true, parse: b => grayscaleXlsx(b, 'ETH'), staking: true },
-  { id: 'ETHW', name: 'Bitwise Ethereum ETF', issuer: 'Bitwise', asset: 'ETH', url: 'https://ethwetf.com/', parse: t => bitwise(t, 'ETHEREUM', 'ETH in Trust') },
+  { id: 'ETHW', name: 'Bitwise Ethereum ETF', issuer: 'Bitwise', asset: 'ETH', url: 'https://www.bitwiseetfs.com/single-asset/ethw', parse: t => bitwise(t, 'ETHEREUM', 'ETH in Trust') },
   { id: 'ETHV', name: 'VanEck Ethereum ETF', issuer: 'VanEck', asset: 'ETH', url: 'https://www.vaneck.com/us/en/investments/ethereum-etf-ethv/downloads/holdings/', binary: true, parse: b => vaneckXlsx(b, 'Ether') },
   { id: 'QETH', name: 'Invesco Galaxy Ethereum ETF', issuer: 'Invesco and Galaxy', asset: 'ETH', page: 'https://www.invesco.com/us/en/financial-products/etfs/invesco-galaxy-ethereum-etf.html',
     url: 'https://dng-api.invesco.com/cache/v1/accounts/en_US/shareclasses/46148D107/holdings/fund?idType=cusip&productType=ETF', parse: t => invescoJson(t, 'PHYSICAL ETHER') },
