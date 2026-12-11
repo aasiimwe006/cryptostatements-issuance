@@ -1,0 +1,38 @@
+name: Official wire archive
+# r463 (founder 11 Dec 2026): keeps every official and issuer release the site's /api/news shows, so the Jurisdictions
+# page can show a jurisdiction's releases beyond the live 24 hours. Every three hours; append only. A push to an
+# official-wire-* branch runs the read as a check and commits nothing.
+on:
+  schedule:
+    - cron: '23 */3 * * *'
+  workflow_dispatch:
+  push:
+    branches: ['official-wire-*']
+permissions:
+  contents: write
+concurrency:
+  group: issuance
+  cancel-in-progress: false
+jobs:
+  wire:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Read the site's official wire and append new releases
+        run: node tools/official_wire.mjs
+      - name: Show the newest
+        run: node -e "const d=require('./official_wire.json');console.log(d.count,'held');d.items.slice(0,15).forEach(x=>console.log(x.t.slice(0,16),x.name,'|',x.title))"
+      - name: Commit official_wire.json (main only)
+        if: github.ref == 'refs/heads/main'
+        run: |
+          git config user.name "issuance-archive"
+          git config user.email "actions@users.noreply.github.com"
+          git add official_wire.json
+          if git diff --cached --quiet; then echo "official_wire.json unchanged"; exit 0; fi
+          git commit -m "Official wire: $(date -u +%Y-%m-%dT%H:%MZ)"
+          git pull --rebase
+          git push
