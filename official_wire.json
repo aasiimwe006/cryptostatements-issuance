@@ -1,0 +1,129 @@
+{
+ "about": "Official wire archive: every official and issuer release the site’s /api/news showed, appended every three hours by tools/official_wire.mjs from https://cryptostatements.ai/api/news, never edited or removed. t is the publisher’s feed time (a feed time is never a clock); first_seen is when this archive first saw it. Official releases are kept only when the title names a digital-asset subject; issuer items are the companies’ own feeds and SEC filing feeds. A release is a primary source, not a record. runs lists the last 60 reads, with any feed that failed.",
+ "updated": "2026-12-11T16:06:00.755Z",
+ "count": 11,
+ "runs": [
+  {
+   "at": "2026-12-11T16:06:00.755Z",
+   "ok": true,
+   "added": 11,
+   "asof": "2026-12-11T16:03:08.629Z",
+   "failed": [
+    "cbuae: HTTP 403",
+    "mstr-8k: timeout"
+   ]
+  }
+ ],
+ "items": [
+  {
+   "t": "2026-12-09T17:30:00.000Z",
+   "src": "ecb",
+   "name": "ECB",
+   "kind": "official",
+   "title": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
+   "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
+   "kw": "cryptography",
+   "first_seen": "2026-12-11T16:06:00.755Z"
+  },
+  {
+   "t": "2026-12-08T16:00:00.000Z",
+   "src": "sec-sp",
+   "name": "SEC speeches",
+   "kind": "official",
+   "title": "Remarks at the Blockchain Association Policy Summit",
+   "link": "https://www.sec.gov/newsroom/speeches-statements/atkins-remarks-blockchain-association-120826",
+   "kw": "blockchain",
+   "first_seen": "2026-12-11T16:06:00.755Z"
+  },
+  {
+   "t": "2026-12-08T15:28:58.000Z",
+   "src": "sec-sp",
+   "name": "SEC speeches",
+   "kind": "official",
+   "title": "Statement on Proposed Amendments to Broker-Dealer Financial Responsibility Rules as Applied to Crypto Assets",
+   "link": "https://www.sec.gov/newsroom/speeches-statements/atkins-120826-statement-proposed-amendments-broker-dealer-financial-responsibility-rules-applied-crypto-assets",
+   "kw": "crypto",
+   "first_seen": "2026-12-11T16:06:00.755Z"
+  },
+  {
+   "t": "2026-12-08T14:06:33.000Z",
+   "src": "sec",
+   "name": "SEC",
+   "kind": "official",
+   "title": "SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets",
+   "link": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
+   "kw": "crypto",
+   "first_seen": "2026-12-11T16:06:00.755Z"
+  },
+  {
+   "t": "2026-12-03T00:00:00.000Z",
+   "src": "bis",
+   "name": "BIS",
+   "kind": "official",
+   "title": "Basel Committee review of prudential standard for banks’ cryptoasset exposures",
+   "link": "https://www.bis.org/media-releases/20261203-basel-committee-review-prudential-standard-banks-cryptoasset-exposures",
+   "kw": "cryptoasset",
+   "first_seen": "2026-12-11T16:06:00.755Z"
+  },
+  {
+   "t": "2026-12-02T14:30:00.000Z",
+   "src": "nsa",
+   "name": "NSA",
+   "kind": "official",
+   "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems",
+   "link": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+   "kw": "cryptography",
+   "first_seen": "2026-12-11T16:06:00.755Z"
+  },
+  {
+   "t": "2026-12-02T14:30:00.000Z",
+   "src": "nsa",
+   "name": "NSA",
+   "kind": "official",
+   "title": "Joint Statement from ONCD, NSA, and CISA on Recent Advances in Cryptographic and Cybersecurity Capabilities",
+   "link": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/",
+   "kw": "cryptographic",
+   "first_seen": "2026-12-11T16:06:00.755Z"
+  },
+  {
+   "t": "2026-12-02T09:00:00.000Z",
+   "src": "ecb",
+   "name": "ECB",
+   "kind": "official",
+   "title": "ECB publishes new digital euro progress report",
+   "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
+   "kw": "digital euro",
+   "first_seen": "2026-12-11T16:06:00.755Z"
+  },
+  {
+   "t": "2026-11-30T21:46:33.000Z",
+   "src": "coin-8k",
+   "name": "Coinbase",
+   "kind": "issuer",
+   "title": "8-K filed",
+   "link": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000125/0001679788-26-000125-index.htm",
+   "filing": true,
+   "first_seen": "2026-12-11T16:06:00.755Z"
+  },
+  {
+   "t": "2026-11-26T00:00:00.000Z",
+   "src": "bis-cb",
+   "name": "Central bankers (BIS)",
+   "kind": "official",
+   "title": "Considerations at the intersection of payments and tokenized markets",
+   "link": "https://www.bis.org/speeches/20261126-considerations-intersection-payments-and-tokenized-markets",
+   "kw": "tokenized",
+   "first_seen": "2026-12-11T16:06:00.755Z"
+  },
+  {
+   "t": "2026-11-24T16:00:00.000Z",
+   "src": "hkma",
+   "name": "HKMA",
+   "kind": "official",
+   "title": "Launch of CMU Digital Asset Platform",
+   "link": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261125-3/",
+   "kw": "digital asset",
+   "first_seen": "2026-12-11T16:06:00.755Z"
+  }
+ ]
+}
