@@ -1,8 +1,17 @@
 {
  "about": "Official wire archive: every official and issuer release the site’s /api/news showed, appended every three hours by tools/official_wire.mjs from https://cryptostatements.ai/api/news, never edited or removed. t is the publisher’s feed time (a feed time is never a clock); first_seen is when this archive first saw it. Official releases are kept only when the title names a digital-asset subject; issuer items are the companies’ own feeds and SEC filing feeds. A release is a primary source, not a record. runs lists the last 60 reads, with any feed that failed.",
- "updated": "2026-12-11T16:06:00.755Z",
- "count": 11,
+ "updated": "2026-12-12T09:47:25.019Z",
+ "count": 14,
  "runs": [
+  {
+   "at": "2026-12-12T09:47:25.019Z",
+   "ok": true,
+   "added": 3,
+   "asof": "2026-12-12T09:47:26.973Z",
+   "failed": [
+    "cbuae: HTTP 403"
+   ]
+  },
   {
    "at": "2026-12-11T16:06:00.755Z",
    "ok": true,
@@ -56,6 +65,16 @@
    "first_seen": "2026-12-11T16:06:00.755Z"
   },
   {
+   "t": "2026-12-07T13:00:16.000Z",
+   "src": "mstr-8k",
+   "name": "Strategy",
+   "kind": "issuer",
+   "title": "8-K filed · Regulation FD Disclosure; Other Events",
+   "link": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526488929/0001193125-26-488929-index.htm",
+   "filing": true,
+   "first_seen": "2026-12-12T09:47:25.019Z"
+  },
+  {
    "t": "2026-12-03T00:00:00.000Z",
    "src": "bis",
    "name": "BIS",
@@ -106,6 +125,16 @@
    "first_seen": "2026-12-11T16:06:00.755Z"
   },
   {
+   "t": "2026-11-30T13:00:14.000Z",
+   "src": "mstr-8k",
+   "name": "Strategy",
+   "kind": "issuer",
+   "title": "8-K filed · Regulation FD Disclosure; Other Events",
+   "link": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526480940/0001193125-26-480940-index.htm",
+   "filing": true,
+   "first_seen": "2026-12-12T09:47:25.019Z"
+  },
+  {
    "t": "2026-11-26T00:00:00.000Z",
    "src": "bis-cb",
    "name": "Central bankers (BIS)",
@@ -124,6 +153,16 @@
    "link": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261125-3/",
    "kw": "digital asset",
    "first_seen": "2026-12-11T16:06:00.755Z"
+  },
+  {
+   "t": "2026-11-23T13:00:14.000Z",
+   "src": "mstr-8k",
+   "name": "Strategy",
+   "kind": "issuer",
+   "title": "8-K filed · Regulation FD Disclosure; Other Events",
+   "link": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526470961/0001193125-26-470961-index.htm",
+   "filing": true,
+   "first_seen": "2026-12-12T09:47:25.019Z"
   }
  ]
 }
